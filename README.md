@@ -7,8 +7,8 @@ I am moving to gitea here: https://danlp6.jumpingcrab.com:433/danlp6
 - Contributions (if shared projects may still happen on github but I now mostly exist here to keep the forks up and mirror code I don't care AI scans up here)
 - (Oh btw Master > main Branch)
 
-| Component | Framework 13 | Spare Framework Mainboard | (ARM) Orange PI 5 |
-|-----------|--------------|------------------------------------|-------------------|
+| Component | Framework 13 |
+|-----------|--------------|
 | CPU | ![Static Badge](https://img.shields.io/badge/CPU-Intel_Core_Ultra_5_125H-blue) |
 | GPU | ![Static Badge](https://img.shields.io/badge/GPU-Intel_Core_Ultra_Arc_iGPU-blue) |
 | RAM | ![Static Badge](https://img.shields.io/badge/RAM-32GB_DDR5-purple) |
